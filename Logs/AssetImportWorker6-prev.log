@@ -1,0 +1,390 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.7f1-2eb0c79396db' branch; Version is '6000.2.7f2 (2b518236b676) revision 2838914'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-b15-06t2" at "2025-12-09T14:54:35.3939003Z"
+OS: 'Windows 10  (10.0.19045) 64bit ProfessionalEducation' Language: 'es' Physical Memory: 32635 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-12-09T14:54:35Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.7f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+55943
+-licensingIpc
+LicenseClient-b15-06t2
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8792]  Target information:
+
+Player connection [8792]  * "[IP] 10.15.0.6 [Port] 0 [Flags] 2 [Guid] 1225718225 [EditorId] 1225718225 [Version] 1048832 [Id] WindowsEditor(7,AULAB15-06) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8792]  * "[IP] 172.30.176.1 [Port] 0 [Flags] 2 [Guid] 1225718225 [EditorId] 1225718225 [Version] 1048832 [Id] WindowsEditor(7,AULAB15-06) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8792] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8792] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 5588, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.3+a4e98f1
+  Session Id:              44dcf59a174a4ea4b115ac19edf06488
+  Correlation Id:          a9937bf78ca599020a3bba5950d1339b
+  External correlation Id: 1617041306230327714
+  Machine Id:              rk4/wnZTdctTDab783WbcWnflrA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-b15-06t2" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-b15-06t2-notifications" at "2025-12-09T14:54:35.4269743Z"
+[Licensing::Module] Licensing Background thread has ended after 0.03s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.93 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.7f2 (2b518236b676)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x2188)
+    Vendor:   NVIDIA
+    VRAM:     3935 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56508
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 1375750539729-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.004066 seconds.
+- Loaded All Assemblies, in  0.376 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 173 ms
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.499 seconds
+Domain Reload Profiling: 871ms
+	BeginReloadAssembly (118ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (160ms)
+		LoadAssemblies (116ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (157ms)
+			TypeCache.Refresh (155ms)
+				TypeCache.ScanAssembly (141ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (500ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (453ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (271ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (48ms)
+			ProcessInitializeOnLoadAttributes (88ms)
+			ProcessInitializeOnLoadMethodAttributes (42ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.685 seconds
+Refreshing native plugins compatible for Editor in 1.63 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.676 seconds
+Domain Reload Profiling: 1357ms
+	BeginReloadAssembly (147ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (462ms)
+		LoadAssemblies (303ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (239ms)
+			TypeCache.Refresh (169ms)
+				TypeCache.ScanAssembly (156ms)
+			BuildScriptInfoCaches (55ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (677ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (539ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (102ms)
+			ProcessInitializeOnLoadAttributes (324ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.22 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6786 unused Assets / (7.9 MB). Loaded Objects now: 7457.
+Memory consumption went from 145.8 MB to 138.0 MB.
+Total: 6.961600 ms (FindLiveObjects: 0.525600 ms CreateObjectMapping: 0.449900 ms MarkObjects: 3.305300 ms  DeleteObjects: 2.679800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 531756.179175 seconds.
+  path: Assets/Tilepalette/New Tile Palette.prefab
+  artifactKey: Guid(009e0204f540cdd448a311d39aca496c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/New Tile Palette.prefab using Guid(009e0204f540cdd448a311d39aca496c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '002560e7bee8fd028d3818260316374d') in 0.3564184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 81
+
+========================================================================
+Received Import Request.
+  Time since last request: 467.400820 seconds.
+  path: Assets/Tilepalette/New Tile Palette.prefab
+  artifactKey: Guid(009e0204f540cdd448a311d39aca496c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/New Tile Palette.prefab using Guid(009e0204f540cdd448a311d39aca496c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c05fbd7095209c9b81cb001de0163d64') in 0.1564335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 55.388715 seconds.
+  path: Assets/Tilepalette/New Tile Palette.prefab
+  artifactKey: Guid(009e0204f540cdd448a311d39aca496c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/New Tile Palette.prefab using Guid(009e0204f540cdd448a311d39aca496c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0643f2bc625a09728f2e87b05c44bfcd') in 0.0426172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 75
+
+========================================================================
+Received Import Request.
+  Time since last request: 46.158502 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c0fed393b8d16fcb951a276ccf2a7f0') in 0.0124436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 56.652624 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0df23ab8814b9b822e447c180bb3bc12') in 0.0410299 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.692659 seconds.
+  path: Assets/Tilepalette/jungle_pack_52_0.asset
+  artifactKey: Guid(eb9074466bf412e4aa0b0fa3078faa45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/jungle_pack_52_0.asset using Guid(eb9074466bf412e4aa0b0fa3078faa45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '175b2cc49d09fc71006f853309595edf') in 0.0283368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.821244 seconds.
+  path: Assets/TilePalette2/jungle_pack_54_0.asset
+  artifactKey: Guid(df755d08fa2e9f04f8740c8bb2a90838) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/jungle_pack_54_0.asset using Guid(df755d08fa2e9f04f8740c8bb2a90838) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2da2fbc8fbad56394c7dbf6e6c2777c2') in 0.0224775 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/TilePalette2/jungle_pack_03_0.asset
+  artifactKey: Guid(ad3a09248f3edaa49b2ad1c4184d7ac3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/jungle_pack_03_0.asset using Guid(ad3a09248f3edaa49b2ad1c4184d7ac3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6ae2495d6a58806b0694c89730cac5bc') in 0.012009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.261078 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b4ba82aef13b745c9eefd2cb5c0bdbf4') in 0.0178035 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 25.599945 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7957267eae290bcc5356162165572ac6') in 0.0133967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.680650 seconds.
+  path: Assets/TilePalette2/jungle_pack_07_0.asset
+  artifactKey: Guid(5d3dc9b9e4ec3704485717be7b466fe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TilePalette2/jungle_pack_07_0.asset using Guid(5d3dc9b9e4ec3704485717be7b466fe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94563fcdaecb638cbc134cc4713e088e') in 0.0135748 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/TilePalette2/jungle_pack_34_0.asset
+  artifactKey: Guid(f7428360420fa8d4f8c6fe574f8871e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TilePalette2/jungle_pack_34_0.asset using Guid(f7428360420fa8d4f8c6fe574f8871e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cac1d7ecbe64ee8127b160e8f1b2533a') in 0.0121216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.240060 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9779e73fcbdec6f3860592f5f557dd2c') in 0.0440384 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 59.321995 seconds.
+  path: Assets/TilePalette2/jungle_pack_35_0.asset
+  artifactKey: Guid(092bffcacd029964da613ceb3f39e778) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TilePalette2/jungle_pack_35_0.asset using Guid(092bffcacd029964da613ceb3f39e778) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '75c5ad009cdcfbd458f3559e7b82e653') in 0.0175651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 150.496011 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5bb51ffd90ea6da9da1d0dc98bb867fd') in 0.0133845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.234041 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9c48d6b5e4384dace48a52e03bf9e1f8') in 0.0537163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.204129 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8cbfc661e4f114d8f210e34b74a943bc') in 0.014508 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 228.230097 seconds.
+  path: Assets/TilePalette2/Jungla2.prefab
+  artifactKey: Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TilePalette2/Jungla2.prefab using Guid(4c4e07e4144faa844a280caddaab4b95) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '40094b510db82720caf9593e6fc64710') in 0.0508394 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 161.626409 seconds.
+  path: Assets/TilePalette2/jungle_pack_09_0.asset
+  artifactKey: Guid(fdf1abe05deba5546ac4a6c9fd55cd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TilePalette2/jungle_pack_09_0.asset using Guid(fdf1abe05deba5546ac4a6c9fd55cd5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4fb1ea60842f82f7c4501e6721bb245') in 0.0162824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/TilePalette2/jungle_pack_15_0.asset
+  artifactKey: Guid(9937d1427f5ace54b987c454a207c4cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TilePalette2/jungle_pack_15_0.asset using Guid(9937d1427f5ace54b987c454a207c4cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f84f58d937b3cc1af83b95da8134a26') in 0.0420392 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/TilePalette2/jungle_pack_13_0.asset
+  artifactKey: Guid(034651640571a6444a255994e35e497b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TilePalette2/jungle_pack_13_0.asset using Guid(034651640571a6444a255994e35e497b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2417d40f1dc65162103a4f2901781c7c') in 0.0163857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

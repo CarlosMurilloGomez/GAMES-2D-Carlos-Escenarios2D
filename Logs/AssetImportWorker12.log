@@ -1,0 +1,926 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.7f1-2eb0c79396db' branch; Version is '6000.2.7f2 (2b518236b676) revision 2838914'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-b15-06t2" at "2025-12-09T16:05:49.1269074Z"
+OS: 'Windows 10  (10.0.19045) 64bit ProfessionalEducation' Language: 'es' Physical Memory: 32635 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-12-09T16:05:49Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.7f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker12
+-projectPath
+C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+-logFile
+Logs/AssetImportWorker12.log
+-srvPort
+56591
+-licensingIpc
+LicenseClient-b15-06t2
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [12352]  Target information:
+
+Player connection [12352]  * "[IP] 10.15.0.6 [Port] 0 [Flags] 2 [Guid] 34626194 [EditorId] 34626194 [Version] 1048832 [Id] WindowsEditor(7,AULAB15-06) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12352]  * "[IP] 172.30.176.1 [Port] 0 [Flags] 2 [Guid] 34626194 [EditorId] 34626194 [Version] 1048832 [Id] WindowsEditor(7,AULAB15-06) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12352] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12352] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 5588, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.3+a4e98f1
+  Session Id:              f43f3c1e44b44cb18c1bf762ef0b9001
+  Correlation Id:          a9937bf78ca599020a3bba5950d1339b
+  External correlation Id: 3711927899778862740
+  Machine Id:              rk4/wnZTdctTDab783WbcWnflrA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-b15-06t2" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-b15-06t2-notifications" at "2025-12-09T16:05:49.1653599Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.94 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.7f2 (2b518236b676)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x2188)
+    Vendor:   NVIDIA
+    VRAM:     3935 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56788
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 1375750539729-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003712 seconds.
+- Loaded All Assemblies, in  0.307 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 194 ms
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.513 seconds
+Domain Reload Profiling: 818ms
+	BeginReloadAssembly (107ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (121ms)
+		LoadAssemblies (106ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (117ms)
+			TypeCache.Refresh (116ms)
+				TypeCache.ScanAssembly (106ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (513ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (477ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (274ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (54ms)
+			ProcessInitializeOnLoadAttributes (98ms)
+			ProcessInitializeOnLoadMethodAttributes (48ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.727 seconds
+Refreshing native plugins compatible for Editor in 1.22 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.623 seconds
+Domain Reload Profiling: 1345ms
+	BeginReloadAssembly (176ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (471ms)
+		LoadAssemblies (329ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (243ms)
+			TypeCache.Refresh (177ms)
+				TypeCache.ScanAssembly (162ms)
+			BuildScriptInfoCaches (54ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (623ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (486ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (273ms)
+			ProcessInitializeOnLoadMethodAttributes (87ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.34 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6786 unused Assets / (8.7 MB). Loaded Objects now: 7457.
+Memory consumption went from 147.5 MB to 138.8 MB.
+Total: 9.570400 ms (FindLiveObjects: 0.626500 ms CreateObjectMapping: 0.571000 ms MarkObjects: 4.088900 ms  DeleteObjects: 4.283200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 536002.209949 seconds.
+  path: Assets/Platformer Art Complete Pack/Base pack/Tiles/stoneRight 1.png
+  artifactKey: Guid(1ed51f2f23e2f5c42a1c902c2db062ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Platformer Art Complete Pack/Base pack/Tiles/stoneRight 1.png using Guid(1ed51f2f23e2f5c42a1c902c2db062ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a77e7d670e43c5a26f3244912061b161') in 0.0916559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.601897 seconds.
+  path: Assets/Platformer Art Complete Pack/Base pack/Tiles/torch 1.png
+  artifactKey: Guid(3cbead81df478cb4787a73d3e668ce2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Platformer Art Complete Pack/Base pack/Tiles/torch 1.png using Guid(3cbead81df478cb4787a73d3e668ce2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47f9bb527c44e1b0de0491fcd08a8b7f') in 0.0184749 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 102.677076 seconds.
+  path: Assets/Tile Palettes/stoneLedgeRight_0.asset
+  artifactKey: Guid(6a2245e242f628c40becb0cfb8a6c316) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/stoneLedgeRight_0.asset using Guid(6a2245e242f628c40becb0cfb8a6c316) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a993d5dfee3499cc49942faa9ac0cae6') in 0.1479861 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.511096 seconds.
+  path: Assets/Tile Palettes/Main Palette.prefab
+  artifactKey: Guid(f9b94939265df4c418a41999ddaa3bf4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/Main Palette.prefab using Guid(f9b94939265df4c418a41999ddaa3bf4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '149ee88e297413f3a5b885b4250a30d0') in 0.0401253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.614749 seconds.
+  path: Assets/Tile Palettes/Main Palette.prefab
+  artifactKey: Guid(f9b94939265df4c418a41999ddaa3bf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/Main Palette.prefab using Guid(f9b94939265df4c418a41999ddaa3bf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd7dc6decf3735a0fb505044f40fdb797') in 0.3595701 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 333
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_8.asset
+  artifactKey: Guid(1e73370ac89265d40862493098d47977) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_8.asset using Guid(1e73370ac89265d40862493098d47977) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0ac90cf31b31d5fcb337cca75c441f67') in 0.0442662 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_0.asset
+  artifactKey: Guid(1667270cb14374e4dbee2e44e854a19d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_0.asset using Guid(1667270cb14374e4dbee2e44e854a19d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '66a71c39727229b204ccc9d12e3f5409') in 0.0158747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_16.asset
+  artifactKey: Guid(1d0f041f58841a74c9bceb9bbafa7bac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_16.asset using Guid(1d0f041f58841a74c9bceb9bbafa7bac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '484131d1838b6d3829b3faf0e26e72be') in 0.0495174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_9.asset
+  artifactKey: Guid(0791d2151d16b83458071d78b988530b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_9.asset using Guid(0791d2151d16b83458071d78b988530b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1050ddd607305073340d1781a5fef0e8') in 0.0139665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_25.asset
+  artifactKey: Guid(8bf7c3e546f8bca4ea3c2f26866469dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_25.asset using Guid(8bf7c3e546f8bca4ea3c2f26866469dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '83865fba2603e7ed414098a8432ad541') in 0.0139406 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_11.asset
+  artifactKey: Guid(d263be5b1042754428dac6784e018dd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_11.asset using Guid(d263be5b1042754428dac6784e018dd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b0ea005bbb3ddaf67b6d0a0dfa5e675c') in 0.0141498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_12.asset
+  artifactKey: Guid(3f8e32c0ed867d74f84ccf112feafccb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_12.asset using Guid(3f8e32c0ed867d74f84ccf112feafccb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '629fda68014028a6351e957b4eeddcfa') in 0.0372531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_19.asset
+  artifactKey: Guid(5bc0cdecd4b355e46a2891f367789721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_19.asset using Guid(5bc0cdecd4b355e46a2891f367789721) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '299ca403d10347dff3f300cb9e5d8676') in 0.0157931 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_17.asset
+  artifactKey: Guid(70d85c084e1fd0e4b93b0b6c665e123f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_17.asset using Guid(70d85c084e1fd0e4b93b0b6c665e123f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96a8b84267c85ff616bbebda0819956e') in 0.0142007 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.601195 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_28.asset
+  artifactKey: Guid(bad61a372e7ff174891a162bd1aa64a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_28.asset using Guid(bad61a372e7ff174891a162bd1aa64a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3806e5f55e151980189c2b3127d078dd') in 0.0225127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_32.asset
+  artifactKey: Guid(541c1a8c0860ec04f894ef2e2ecee578) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_32.asset using Guid(541c1a8c0860ec04f894ef2e2ecee578) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aff35fb95dd033b04907be202dc4922a') in 0.0176099 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.264863 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_37.asset
+  artifactKey: Guid(b27aa7358aa545f458d358ecd1af1b02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_37.asset using Guid(b27aa7358aa545f458d358ecd1af1b02) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8d37f6bb90554e76f9b7d017d1f80ab4') in 0.0181659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_42.asset
+  artifactKey: Guid(1ceeb25782da5a743b5e24ddafb75dcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_42.asset using Guid(1ceeb25782da5a743b5e24ddafb75dcf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17262d7bf2af83229dc553fdfb92eefe') in 0.0173331 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_45.asset
+  artifactKey: Guid(20cf5d8d2af094a478ffd4312c69b064) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_45.asset using Guid(20cf5d8d2af094a478ffd4312c69b064) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '74141f9ed94d3e8fffe49a2b598e67ad') in 0.0154417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_61.asset
+  artifactKey: Guid(8d137fced7584f940af21873a514476a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_61.asset using Guid(8d137fced7584f940af21873a514476a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dcc94faea42354353e6981194b06bf5b') in 0.017448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_62.asset
+  artifactKey: Guid(a284cbfc8dfbe554382174bada392239) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_62.asset using Guid(a284cbfc8dfbe554382174bada392239) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '730b9327e6a88b59d6832aa5656451d7') in 0.0165343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_58.asset
+  artifactKey: Guid(3f0a76b41075b2342b8e949f54d081a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_58.asset using Guid(3f0a76b41075b2342b8e949f54d081a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '78e9c0a4842afcb042d002e2c4f259f1') in 0.0187477 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_53.asset
+  artifactKey: Guid(f9da204cb6b19754f8e9f214180418ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_53.asset using Guid(f9da204cb6b19754f8e9f214180418ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4e7021fa8783b0ca9b156a3ce7abccd') in 0.0423348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.030823 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_64.asset
+  artifactKey: Guid(7c35b5f03176af849b0c370c7c52580a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_64.asset using Guid(7c35b5f03176af849b0c370c7c52580a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b5e24378874a8cb72672e702c04f9c6e') in 0.0174913 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_68.asset
+  artifactKey: Guid(d267ef812c3851f47959de2554d33578) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_68.asset using Guid(d267ef812c3851f47959de2554d33578) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3568999a7cc234b858dc441152323939') in 0.0166855 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.295894 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_73.asset
+  artifactKey: Guid(6c88504f4189d9c47a5abe1e3a8f9137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_73.asset using Guid(6c88504f4189d9c47a5abe1e3a8f9137) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6f7e87ae19d9fa40a4823dfd607314df') in 0.0196417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_78.asset
+  artifactKey: Guid(104b6caba194ae44c902b0493f1c59fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_78.asset using Guid(104b6caba194ae44c902b0493f1c59fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '163c37a2921d2a92d4bbf0ce6d6c66ee') in 0.0194286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_85.asset
+  artifactKey: Guid(55b0a5955d2061243ac6602547812e82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_85.asset using Guid(55b0a5955d2061243ac6602547812e82) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17a45d0eb9de532924f870408d14fe52') in 0.0168597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_105.asset
+  artifactKey: Guid(bd01dd623d53603468129bf67fe602e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_105.asset using Guid(bd01dd623d53603468129bf67fe602e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd79c1a37c283bfc2ca29f1e507280414') in 0.0161271 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_91.asset
+  artifactKey: Guid(c9fbcf41e6db13a42a0bf01158777033) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_91.asset using Guid(c9fbcf41e6db13a42a0bf01158777033) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4277c9a768a4250d106a4d361c8c120') in 0.0158728 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_84.asset
+  artifactKey: Guid(071d138ee9356374b9c6d5d34f0dc84c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_84.asset using Guid(071d138ee9356374b9c6d5d34f0dc84c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0993fb2ce306dfe4a511557373908283') in 0.0143078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_101.asset
+  artifactKey: Guid(e24661f286247994a9aeb27a7f217b94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_101.asset using Guid(e24661f286247994a9aeb27a7f217b94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5526248bd5ee70f1ecdad25c7f4c71f7') in 0.0138368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_88.asset
+  artifactKey: Guid(b55a7c7a94f57a843996a217e18457b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_88.asset using Guid(b55a7c7a94f57a843996a217e18457b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd220031e6e366d131197b7531eae9424') in 0.0151755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_102.asset
+  artifactKey: Guid(b7fb702e0672fe84191164a62ac99920) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_102.asset using Guid(b7fb702e0672fe84191164a62ac99920) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e364d2c66ec122e490918499b9b581da') in 0.0366183 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_112.asset
+  artifactKey: Guid(e1ed85eac088a2548beeb307f31249d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_112.asset using Guid(e1ed85eac088a2548beeb307f31249d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '63e0d26e0d184965eb91ab903d249575') in 0.0157646 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_122.asset
+  artifactKey: Guid(bd93d3d4367e4234492b996ac01edd87) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_122.asset using Guid(bd93d3d4367e4234492b996ac01edd87) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '48dd7cbb4a009dcd7842f036c41cd6a2') in 0.0157217 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_117.asset
+  artifactKey: Guid(1397e39d024e55545a588d9d78737298) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_117.asset using Guid(1397e39d024e55545a588d9d78737298) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '618b4cd3bd001faec6966c0f4a30d2a8') in 0.0139809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_116.asset
+  artifactKey: Guid(4b6f02891338e154aadcd97a3447fe35) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_116.asset using Guid(4b6f02891338e154aadcd97a3447fe35) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3fde8bd9d6137feeace0d2359f3e9a92') in 0.0179889 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_113.asset
+  artifactKey: Guid(dc293da4f3bc52f45ba95fcae2563e50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_113.asset using Guid(dc293da4f3bc52f45ba95fcae2563e50) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '67ced331c91356d78e825181493c46fe') in 0.017695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.023844 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_127.asset
+  artifactKey: Guid(7c4ea023aee78b641b0f731044e5c6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_127.asset using Guid(7c4ea023aee78b641b0f731044e5c6f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a80dc8159ca09a3f5e9c5e01c364025') in 0.0177037 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_130.asset
+  artifactKey: Guid(2820068d492637d4e9a49c540bf65023) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_130.asset using Guid(2820068d492637d4e9a49c540bf65023) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e498e10e99357b36007567e568a132c5') in 0.0170366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_137.asset
+  artifactKey: Guid(cd0ebc93fbd8c1c4ab37b339eb61544b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_137.asset using Guid(cd0ebc93fbd8c1c4ab37b339eb61544b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '420bedb0fcd8c3d4da2369e9ae703067') in 0.0145718 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_144.asset
+  artifactKey: Guid(05c9827d3f73f0441a4bf3d9a446ee32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_144.asset using Guid(05c9827d3f73f0441a4bf3d9a446ee32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0d6a8e2bbaa862e90096ab97f580d856') in 0.0392128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_146.asset
+  artifactKey: Guid(ff4baddc8a97f2144bad17926e849ad2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_146.asset using Guid(ff4baddc8a97f2144bad17926e849ad2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35cd22c3129b83c68e04a0f62549d9c4') in 0.0162753 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_149.asset
+  artifactKey: Guid(a906a407188db504c8388ab3b0676746) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_149.asset using Guid(a906a407188db504c8388ab3b0676746) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5a27ea0e224c13f37f8a6644db328bdb') in 0.0386905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.061650 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_154.asset
+  artifactKey: Guid(9c15522d0b49f9e479087988093bbb1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_154.asset using Guid(9c15522d0b49f9e479087988093bbb1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0e0a88e1a22ab48bf2a4ef5d67007227') in 0.0158206 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_161.asset
+  artifactKey: Guid(924674b4b8c846f43b47f5dfc548e1df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_161.asset using Guid(924674b4b8c846f43b47f5dfc548e1df) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dfcb4b74fcab3d3c6779b400e0c0d9d5') in 0.0018254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_157.asset
+  artifactKey: Guid(cc33726a5eb3e3f4c839624ecd812844) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_157.asset using Guid(cc33726a5eb3e3f4c839624ecd812844) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '63439b41282d49425fdbc73861c5c70b') in 0.002127 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles_spritesheet_158.asset
+  artifactKey: Guid(6824bd2d58bfcc34a8d7a7fa0d515362) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tile Palettes/tiles_spritesheet_158.asset using Guid(6824bd2d58bfcc34a8d7a7fa0d515362) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'efca5dadb0ace81ef794b079e6937878') in 0.0018494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 52.294125 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_21.asset
+  artifactKey: Guid(c587b1305b67df14a90af488e976ed8f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_21.asset using Guid(c587b1305b67df14a90af488e976ed8f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6131f9191598f71b24c52d7218e51026') in 0.0206722 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_93.asset
+  artifactKey: Guid(ee5eef80a7e33c54883bec937fb78584) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_93.asset using Guid(ee5eef80a7e33c54883bec937fb78584) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dc6f0a11be6e0c9164e402dbb4f184b6') in 0.0138239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_17.asset
+  artifactKey: Guid(70d85c084e1fd0e4b93b0b6c665e123f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_17.asset using Guid(70d85c084e1fd0e4b93b0b6c665e123f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b4a2afe9480e2983bd077733c334cb85') in 0.0143128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_16.asset
+  artifactKey: Guid(1d0f041f58841a74c9bceb9bbafa7bac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_16.asset using Guid(1d0f041f58841a74c9bceb9bbafa7bac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '83daf841c43529de620ac9c5754808b5') in 0.0152352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_144.asset
+  artifactKey: Guid(05c9827d3f73f0441a4bf3d9a446ee32) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_144.asset using Guid(05c9827d3f73f0441a4bf3d9a446ee32) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f5dca46b166c0aafa55f10ad4ecd8377') in 0.0149107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_36.asset
+  artifactKey: Guid(bffefaddd35dfe54ab8167c10304a507) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_36.asset using Guid(bffefaddd35dfe54ab8167c10304a507) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1bb7d84b706307f963d4dc5efe938358') in 0.0146726 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_39.asset
+  artifactKey: Guid(abcfb1ac18cb6a44bb3d43ed56ba9adc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_39.asset using Guid(abcfb1ac18cb6a44bb3d43ed56ba9adc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7cfaf6c6e9199ae870d56711fcfbfc07') in 0.0149508 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_37.asset
+  artifactKey: Guid(b27aa7358aa545f458d358ecd1af1b02) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_37.asset using Guid(b27aa7358aa545f458d358ecd1af1b02) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '44c0d721c0253de89eb9fa9c5f3731d8') in 0.0153232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_70.asset
+  artifactKey: Guid(c0d407282ad3e494ca3f2ad7f3ebddee) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_70.asset using Guid(c0d407282ad3e494ca3f2ad7f3ebddee) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '44be3acbf0ce503eee3fd314bd420c60') in 0.0142065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_23.asset
+  artifactKey: Guid(264626a44d0f8b5489671951f3bbc55f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_23.asset using Guid(264626a44d0f8b5489671951f3bbc55f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1e30f158a51b12eed0eab41a2f54754d') in 0.0133258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_112.asset
+  artifactKey: Guid(e1ed85eac088a2548beeb307f31249d7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_112.asset using Guid(e1ed85eac088a2548beeb307f31249d7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '67618ea02386bcf6d8af642c0960b9dd') in 0.0136792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_87.asset
+  artifactKey: Guid(81fedaa100c2b834c877ca082210faa5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_87.asset using Guid(81fedaa100c2b834c877ca082210faa5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e7bd1d1500780ad492dac1af378dd55') in 0.0134295 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_5.asset
+  artifactKey: Guid(40fd6ffc159c786438b18b4a74e33cf7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_5.asset using Guid(40fd6ffc159c786438b18b4a74e33cf7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '756f3cdf0181203e926d522f48116fe1') in 0.0153651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_76.asset
+  artifactKey: Guid(7b99c6080816dce4a869f053da53b671) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_76.asset using Guid(7b99c6080816dce4a869f053da53b671) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37b4d1af9bf7d385224f686631eb438b') in 0.0135576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_61.asset
+  artifactKey: Guid(8d137fced7584f940af21873a514476a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_61.asset using Guid(8d137fced7584f940af21873a514476a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '560f3502585b33c282a8c6679ef9fc6c') in 0.0362801 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_58.asset
+  artifactKey: Guid(3f0a76b41075b2342b8e949f54d081a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_58.asset using Guid(3f0a76b41075b2342b8e949f54d081a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f728b6fe8ec0d17f935d632363c47dd3') in 0.013898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_25.asset
+  artifactKey: Guid(8bf7c3e546f8bca4ea3c2f26866469dc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_25.asset using Guid(8bf7c3e546f8bca4ea3c2f26866469dc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da952a12b055d835d937206bd7db9a67') in 0.0141077 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_2.asset
+  artifactKey: Guid(668aa0fd58ba9d143835a5e66a22fe16) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_2.asset using Guid(668aa0fd58ba9d143835a5e66a22fe16) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '93db7a1cadba006461e5602063fb3c09') in 0.0126193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_27.asset
+  artifactKey: Guid(77360e7e1b4d8774bb612e3422220dd2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_27.asset using Guid(77360e7e1b4d8774bb612e3422220dd2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '69949dd10ac4699e84666d942d193158') in 0.0126848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_80.asset
+  artifactKey: Guid(a1826b54e3004da4fa76eb278339845d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_80.asset using Guid(a1826b54e3004da4fa76eb278339845d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9785b6a2291cb289bdef29ebfed6f112') in 0.0130941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_119.asset
+  artifactKey: Guid(50a252dd63986ba45a634377aea4f857) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_119.asset using Guid(50a252dd63986ba45a634377aea4f857) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '93e5cd986e11c1e2aac3eb78393cc8f7') in 0.0133597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_95.asset
+  artifactKey: Guid(33086a90b091d814cba506946e8e2fe8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_95.asset using Guid(33086a90b091d814cba506946e8e2fe8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c4d60611c5bd48063e8e3a11b055f59a') in 0.013689 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_56.asset
+  artifactKey: Guid(5aee00c7651fe4a46852e7fd4ca02a5c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_56.asset using Guid(5aee00c7651fe4a46852e7fd4ca02a5c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9f5501a11da964f3f4507850abbbda67') in 0.0130071 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_45.asset
+  artifactKey: Guid(20cf5d8d2af094a478ffd4312c69b064) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_45.asset using Guid(20cf5d8d2af094a478ffd4312c69b064) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af34553b17759b254d00e7388d7da02e') in 0.0142179 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_91.asset
+  artifactKey: Guid(c9fbcf41e6db13a42a0bf01158777033) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_91.asset using Guid(c9fbcf41e6db13a42a0bf01158777033) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f61bb7ddb1fa6912376558a167630373') in 0.0144227 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_32.asset
+  artifactKey: Guid(541c1a8c0860ec04f894ef2e2ecee578) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_32.asset using Guid(541c1a8c0860ec04f894ef2e2ecee578) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e028f33d85f85eb522feb98cfd4f513') in 0.012257 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_145.asset
+  artifactKey: Guid(976079a8dfe1ba1428f9ba71f18cbfa3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_145.asset using Guid(976079a8dfe1ba1428f9ba71f18cbfa3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '61f2baee27f00fd969e366b61af012a8') in 0.0135569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_64.asset
+  artifactKey: Guid(7c35b5f03176af849b0c370c7c52580a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_64.asset using Guid(7c35b5f03176af849b0c370c7c52580a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '86d5400f980432cd3f31dbd289069cb9') in 0.01362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_113.asset
+  artifactKey: Guid(dc293da4f3bc52f45ba95fcae2563e50) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_113.asset using Guid(dc293da4f3bc52f45ba95fcae2563e50) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '986c19d26353e60957233a66ccc448df') in 0.0140551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_86.asset
+  artifactKey: Guid(b47ae045ecfd71f4483d6110d3358cc1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_86.asset using Guid(b47ae045ecfd71f4483d6110d3358cc1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '13b69c75e795e637b7f17987b5358be6') in 0.0144653 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_42.asset
+  artifactKey: Guid(1ceeb25782da5a743b5e24ddafb75dcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_42.asset using Guid(1ceeb25782da5a743b5e24ddafb75dcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dddacd9b49c38715d130362d0f63b74a') in 0.0134723 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_124.asset
+  artifactKey: Guid(9090c1b93c807e94480759b694981d8b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_124.asset using Guid(9090c1b93c807e94480759b694981d8b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7fc938ebe62ad5584100a6fe8c74d858') in 0.0183671 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_140.asset
+  artifactKey: Guid(8451b0999089d65418f5566b2bb460a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_140.asset using Guid(8451b0999089d65418f5566b2bb460a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73925a922fb6b3f864ded7b48680bcd3') in 0.0150073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_134.asset
+  artifactKey: Guid(985aec53ac34f0c4a933b1ac7d29e442) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_134.asset using Guid(985aec53ac34f0c4a933b1ac7d29e442) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8d0bd4a46c91ecc1ad4e54515979e65d') in 0.028337 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_121.asset
+  artifactKey: Guid(ffb098b06eb5e1640a3bbbaff5d9b8a3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_121.asset using Guid(ffb098b06eb5e1640a3bbbaff5d9b8a3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4cf5ba24d998f64c7a3686a78b5ab3f3') in 0.018449 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_78.asset
+  artifactKey: Guid(104b6caba194ae44c902b0493f1c59fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_78.asset using Guid(104b6caba194ae44c902b0493f1c59fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1292caba805a99ab79f3e6f6067a260c') in 0.0178587 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_8.asset
+  artifactKey: Guid(1e73370ac89265d40862493098d47977) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_8.asset using Guid(1e73370ac89265d40862493098d47977) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8154ce0c9006e0354d31a37eddb4c3aa') in 0.0146321 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_82.asset
+  artifactKey: Guid(e8ab8ace089ce864db9c84867c80343b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_82.asset using Guid(e8ab8ace089ce864db9c84867c80343b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '368fc4789a23c4447a37e358add85bff') in 0.0148866 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Tile Palettes/tiles/tiles_spritesheet_22.asset
+  artifactKey: Guid(9590ca5174e82a148a846cc93e448c68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tile Palettes/tiles/tiles_spritesheet_22.asset using Guid(9590ca5174e82a148a846cc93e448c68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c33661966fec243b97fbbec13346a8c4') in 0.0383282 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

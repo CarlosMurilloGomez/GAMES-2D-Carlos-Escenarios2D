@@ -1,0 +1,862 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.7f1-2eb0c79396db' branch; Version is '6000.2.7f2 (2b518236b676) revision 2838914'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-b15-06t2" at "2025-12-09T14:48:16.8477948Z"
+OS: 'Windows 10  (10.0.19045) 64bit ProfessionalEducation' Language: 'es' Physical Memory: 32635 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-12-09T14:48:16Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.7f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+55943
+-licensingIpc
+LicenseClient-b15-06t2
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [16628]  Target information:
+
+Player connection [16628]  * "[IP] 10.15.0.6 [Port] 0 [Flags] 2 [Guid] 3316969054 [EditorId] 3316969054 [Version] 1048832 [Id] WindowsEditor(7,AULAB15-06) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16628]  * "[IP] 172.30.176.1 [Port] 0 [Flags] 2 [Guid] 3316969054 [EditorId] 3316969054 [Version] 1048832 [Id] WindowsEditor(7,AULAB15-06) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16628] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16628] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 5588, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.3+a4e98f1
+  Session Id:              05ebe211cc354f519e0a3cd3cb9ffa4d
+  Correlation Id:          a9937bf78ca599020a3bba5950d1339b
+  External correlation Id: 3405968253001224536
+  Machine Id:              rk4/wnZTdctTDab783WbcWnflrA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-b15-06t2" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-b15-06t2-notifications" at "2025-12-09T14:48:16.8777193Z"
+[Licensing::Module] Licensing Background thread has ended after 0.03s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.70 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.7f2 (2b518236b676)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/UnityGithub/GAMES-2D-Carlos-Escenarios2D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x2188)
+    Vendor:   NVIDIA
+    VRAM:     3935 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56048
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 1375750539729-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.7f2/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003839 seconds.
+- Loaded All Assemblies, in  0.314 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 179 ms
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.474 seconds
+Domain Reload Profiling: 786ms
+	BeginReloadAssembly (105ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (120ms)
+		LoadAssemblies (103ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (117ms)
+			TypeCache.Refresh (116ms)
+				TypeCache.ScanAssembly (106ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (474ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (440ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (263ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (86ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+- Loaded All Assemblies, in  0.653 seconds
+Refreshing native plugins compatible for Editor in 1.14 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.624 seconds
+Domain Reload Profiling: 1273ms
+	BeginReloadAssembly (142ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (429ms)
+		LoadAssemblies (300ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (209ms)
+			TypeCache.Refresh (153ms)
+				TypeCache.ScanAssembly (140ms)
+			BuildScriptInfoCaches (43ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (624ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (488ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (281ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.33 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6786 unused Assets / (8.2 MB). Loaded Objects now: 7457.
+Memory consumption went from 147.6 MB to 139.4 MB.
+Total: 7.694800 ms (FindLiveObjects: 0.533800 ms CreateObjectMapping: 0.481300 ms MarkObjects: 3.672600 ms  DeleteObjects: 3.006200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 531349.299484 seconds.
+  path: Assets
+  artifactKey: Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets using Guid(00000000000000001000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fa1d5d9d7311b80ba4a397b5b86502e5') in 0.0048758 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.111627 seconds.
+  path: Assets/DefaultVolumeProfile.asset
+  artifactKey: Guid(3f9215ea0144899419cfbc0957140d3f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/DefaultVolumeProfile.asset using Guid(3f9215ea0144899419cfbc0957140d3f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8450419c5a0a1f47469292c99d7c2848') in 0.1682281 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_05.png
+  artifactKey: Guid(ea5a2edbc36239247823fbdf8329f560) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_05.png using Guid(ea5a2edbc36239247823fbdf8329f560) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bdcb4980159fcfd955f930ec98877336') in 0.0599549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Settings/Renderer2D.asset
+  artifactKey: Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Renderer2D.asset using Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5ed730cedf346efd0a6f10dc0f554ed') in 0.0412338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/License.txt
+  artifactKey: Guid(51df2be8145b44441a41a226ce63663f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/License.txt using Guid(51df2be8145b44441a41a226ce63663f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '027b2059c6f61dc8ca72ff27fe1b0f18') in 0.0110409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/sample.png
+  artifactKey: Guid(abdbb5205b357c14f8e6dbce1354e500) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/sample.png using Guid(abdbb5205b357c14f8e6dbce1354e500) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7457b206183026d9f2b6a002d9d6383c') in 0.0301532 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_68.png
+  artifactKey: Guid(41dd02dda8066b8468282b3caf9140f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_68.png using Guid(41dd02dda8066b8468282b3caf9140f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b660ac1dc411fb64496ad517d72d4a7') in 0.0188126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_07.png
+  artifactKey: Guid(b3ec352d336a4374b8a39681e8b07d23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_07.png using Guid(b3ec352d336a4374b8a39681e8b07d23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '471288ea71dca607087e400affbf4a9f') in 0.0184799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_13.png
+  artifactKey: Guid(e06c2af81f8e0944f8ed8cba87265892) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_13.png using Guid(e06c2af81f8e0944f8ed8cba87265892) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c22433b01aa6da2839901d6b8b5572c') in 0.0186962 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_59.png
+  artifactKey: Guid(cec8932da707ab243a13ae8876aeb087) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_59.png using Guid(cec8932da707ab243a13ae8876aeb087) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '13a725e59d16fc02605cc4a65fb2737f') in 0.0178082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_64.png
+  artifactKey: Guid(40491bed8df56ca48ab04cf464a4fa02) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_64.png using Guid(40491bed8df56ca48ab04cf464a4fa02) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3f8e558500ddfc4611cb599fc89c7349') in 0.1770548 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Settings/UniversalRP.asset
+  artifactKey: Guid(681886c5eb7344803b6206f758bf0b1c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/UniversalRP.asset using Guid(681886c5eb7344803b6206f758bf0b1c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b5b0dbb7980a35e08564e8b5481c87a7') in 0.0516969 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/Vector/jungle_pack.svg
+  artifactKey: Guid(83f994205ce85094c88f936c942123f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/Vector/jungle_pack.svg using Guid(83f994205ce85094c88f936c942123f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f672d03a9a2ea4249ce3c901c1365271') in 0.0125059 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_65.png
+  artifactKey: Guid(ccd860d0dc1420b43ba09177953dbe30) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_65.png using Guid(ccd860d0dc1420b43ba09177953dbe30) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c4ae093c4a5617f78ae0f1698fc3d047') in 0.0188084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/bg_jungle.png
+  artifactKey: Guid(3e0edd8cc581f5c4f8877ffe6a50aabd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/bg_jungle.png using Guid(3e0edd8cc581f5c4f8877ffe6a50aabd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62c670a74cfd35cbd3715f11cf4c8211') in 0.0216287 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_19.png
+  artifactKey: Guid(d0f8554d8f07b564180911ee1a8c34b8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_19.png using Guid(d0f8554d8f07b564180911ee1a8c34b8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b2932baff8fe04578bb993b19731f1f') in 0.0202063 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_40.png
+  artifactKey: Guid(007c7cd6fef7dd4408554bad774888ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_40.png using Guid(007c7cd6fef7dd4408554bad774888ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd45769f33783d854ac160844039af9be') in 0.0194739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_66.png
+  artifactKey: Guid(e8ec8cc7314607b48b6da135e456ad1b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_66.png using Guid(e8ec8cc7314607b48b6da135e456ad1b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e9251fc06b374543c0fa6889d8ffc93') in 0.0186394 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a90120d6378765752657d9a5ef469ec4') in 0.3131987 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/spritesheet_decor.png
+  artifactKey: Guid(bcde874ec7ac5c44faff465845f1c7f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/spritesheet_decor.png using Guid(bcde874ec7ac5c44faff465845f1c7f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a4f62a88dfd4c5952132d86b230f31c') in 0.0366107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Settings/Lit2DSceneTemplate.scenetemplate
+  artifactKey: Guid(d03ed43fc9d8a4f2e9fa70c1c7916eb9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Lit2DSceneTemplate.scenetemplate using Guid(d03ed43fc9d8a4f2e9fa70c1c7916eb9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f2949ee1770d0733aa068ee3d6d2ce9') in 0.053399 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_33.png
+  artifactKey: Guid(562c16dca308a6647b2a4a3030e2c1c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_33.png using Guid(562c16dca308a6647b2a4a3030e2c1c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '09b702f43840dd6bea1f5bd56984b583') in 0.0167933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_39.png
+  artifactKey: Guid(086c5a2c2aaba8d43af7e8584efbec21) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_39.png using Guid(086c5a2c2aaba8d43af7e8584efbec21) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0da072a4c81d0d8c829eb2189a1decb4') in 0.0173531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_34.png
+  artifactKey: Guid(4929ae78994cb9e4eb4d7e7c172447ff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_34.png using Guid(4929ae78994cb9e4eb4d7e7c172447ff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '662b88c8084163426953797b3869b7b3') in 0.0209857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_09.png
+  artifactKey: Guid(9764f8156d3435a4aa16d18fd28be683) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_09.png using Guid(9764f8156d3435a4aa16d18fd28be683) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0b96adac72a8153261cc54b60d0be68b') in 0.0219531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_57.png
+  artifactKey: Guid(49039cf02d3cb6545b7d45ccaee8bb1a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_57.png using Guid(49039cf02d3cb6545b7d45ccaee8bb1a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f6780ff07e7b7fbb3104f3a03d3d9cc4') in 0.0171381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/bg_jungle_layers/bg5_e.png
+  artifactKey: Guid(b7c64776f0a88cd4a9c5207b5b9993f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/bg_jungle_layers/bg5_e.png using Guid(b7c64776f0a88cd4a9c5207b5b9993f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7a3dfe7c43609a86a3e9cdacd81a52d5') in 0.0214562 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_41.png
+  artifactKey: Guid(02119845fa88f914baf56a34fc9e44fd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_41.png using Guid(02119845fa88f914baf56a34fc9e44fd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0699a52cb9c86d2dfa573c5b836320bf') in 0.0183305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.277178 seconds.
+  path: Assets/Sprites/spritesheet_decor.png
+  artifactKey: Guid(bcde874ec7ac5c44faff465845f1c7f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/spritesheet_decor.png using Guid(bcde874ec7ac5c44faff465845f1c7f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe9d20ff34171127b20bbbdb9afc24f7') in 0.2791849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 48.078611 seconds.
+  path: Assets/Tilepalette/spritesheet_28.asset
+  artifactKey: Guid(fe9fadfd1cc030b4290d4e037c788ac2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_28.asset using Guid(fe9fadfd1cc030b4290d4e037c788ac2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f46bfb6d6d12c1f2149eae1b0a49444a') in 0.0285797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tilepalette/spritesheet_16.asset
+  artifactKey: Guid(43e12e5d758ca454ab3cd7a61768223c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_16.asset using Guid(43e12e5d758ca454ab3cd7a61768223c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c118565ba643f809bff31d9c7a802e2c') in 0.0122747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tilepalette/spritesheet_22.asset
+  artifactKey: Guid(65d0ae2179dc4d0439695e9c4cbc7d83) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_22.asset using Guid(65d0ae2179dc4d0439695e9c4cbc7d83) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '441c2070ee57d9ced01c342bba1a7d07') in 0.0136145 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tilepalette/spritesheet_2.asset
+  artifactKey: Guid(524d35a715f5ed644bc2c8e9cdad74bd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_2.asset using Guid(524d35a715f5ed644bc2c8e9cdad74bd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc8db3b6af744d4d69ce6c1efb1286b4') in 0.0134482 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tilepalette/spritesheet_8.asset
+  artifactKey: Guid(036b84e91485fc644b205eaa2568e3b2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_8.asset using Guid(036b84e91485fc644b205eaa2568e3b2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b8e653c1f35bc5592876fb10638d9b1b') in 0.0132691 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tilepalette/spritesheet_23.asset
+  artifactKey: Guid(c0fd75e629b47aa41b131348b45e7242) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_23.asset using Guid(c0fd75e629b47aa41b131348b45e7242) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c3c004fb175f51d10b703146ab82c444') in 0.0127415 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tilepalette/spritesheet_0.asset
+  artifactKey: Guid(d7a26ecaa5b3636459c87b937810b993) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_0.asset using Guid(d7a26ecaa5b3636459c87b937810b993) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3d77108e8186fc00fbe35b338de0e7ec') in 0.0122522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tilepalette/spritesheet_27.asset
+  artifactKey: Guid(eff11a164961eb84aa7128230b1750a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_27.asset using Guid(eff11a164961eb84aa7128230b1750a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b671eb6a41b523917992ffa652ab99eb') in 0.0121786 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Tilepalette/spritesheet_9.asset
+  artifactKey: Guid(da9d207f00148ea49ac2edb1e97cbd7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_9.asset using Guid(da9d207f00148ea49ac2edb1e97cbd7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1d1b91347ba6c042393db81eaf567bcc') in 0.313212 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tilepalette/spritesheet_17.asset
+  artifactKey: Guid(951a5714237ef764aa0c44f60c97fae4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_17.asset using Guid(951a5714237ef764aa0c44f60c97fae4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '78d6d963ea9525b8673dc73829309ca3') in 0.0133426 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tilepalette/spritesheet_15.asset
+  artifactKey: Guid(3701b4276aa61724880f1867d2220b8e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_15.asset using Guid(3701b4276aa61724880f1867d2220b8e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3c4b81cd87a2610ecea636b9f6f2108a') in 0.0131364 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tilepalette/spritesheet_31.asset
+  artifactKey: Guid(1c269c2330727f947b1ff37c6a846f92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_31.asset using Guid(1c269c2330727f947b1ff37c6a846f92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a333345116d81e2c9e94eb553999512') in 0.0116113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Tilepalette/spritesheet_1.asset
+  artifactKey: Guid(38fe25d59f0c4464eaaccda07dc0adc8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_1.asset using Guid(38fe25d59f0c4464eaaccda07dc0adc8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1247fdcebfca0c59aa07c4eb79af4983') in 0.0127998 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Tilepalette/spritesheet_11.asset
+  artifactKey: Guid(7dedd255bdeef8745af4c484a4076336) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_11.asset using Guid(7dedd255bdeef8745af4c484a4076336) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '263225ccf964207b8d1d88e8b8aaa9c0') in 0.013092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tilepalette/spritesheet_24.asset
+  artifactKey: Guid(e6d1e15dd3d98144f91453b13b057b22) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_24.asset using Guid(e6d1e15dd3d98144f91453b13b057b22) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5f3620df4e8c0e3ff6053b4f6027ace6') in 0.0142888 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tilepalette/spritesheet_19.asset
+  artifactKey: Guid(8763d44fe8f3612458ca9c1f3ee272da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/spritesheet_19.asset using Guid(8763d44fe8f3612458ca9c1f3ee272da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a9cf816c9f0c7b213a422d2cd3920abe') in 0.0238948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.195035 seconds.
+  path: Assets/Tilepalette/spritesheet_0.asset
+  artifactKey: Guid(d7a26ecaa5b3636459c87b937810b993) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_0.asset using Guid(d7a26ecaa5b3636459c87b937810b993) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab96ae2bf8b217dc37e4a5f11c6e8ff9') in 0.0391628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Tilepalette/spritesheet_28.asset
+  artifactKey: Guid(fe9fadfd1cc030b4290d4e037c788ac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_28.asset using Guid(fe9fadfd1cc030b4290d4e037c788ac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c6209e5b1c247c21f70418fcee1653f1') in 0.0141701 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Tilepalette/spritesheet_10.asset
+  artifactKey: Guid(82b8819af27e08f44b7a35e77d533efe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_10.asset using Guid(82b8819af27e08f44b7a35e77d533efe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '177b3c6077bf0bf380b134c656646a28') in 0.0169186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tilepalette/spritesheet_11.asset
+  artifactKey: Guid(7dedd255bdeef8745af4c484a4076336) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_11.asset using Guid(7dedd255bdeef8745af4c484a4076336) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '25c7cc2a529af777e0f07e8c441b9a92') in 0.0236228 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tilepalette/spritesheet_15.asset
+  artifactKey: Guid(3701b4276aa61724880f1867d2220b8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_15.asset using Guid(3701b4276aa61724880f1867d2220b8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4651471a7a72e2bad5330dab0d7434aa') in 0.0152823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tilepalette/spritesheet_19.asset
+  artifactKey: Guid(8763d44fe8f3612458ca9c1f3ee272da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_19.asset using Guid(8763d44fe8f3612458ca9c1f3ee272da) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2c9ab220b8371874e5f0b425a242bbb6') in 0.0159002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Tilepalette/spritesheet_25.asset
+  artifactKey: Guid(c3718d694c1643944ab8639404c8fec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_25.asset using Guid(c3718d694c1643944ab8639404c8fec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8a9e384a62e7d2f32bfdf8e623d6f443') in 0.0164261 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Tilepalette/spritesheet_5.asset
+  artifactKey: Guid(cf6e286d5c5d4d744bcbe16e48dd1da2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_5.asset using Guid(cf6e286d5c5d4d744bcbe16e48dd1da2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'db330c52125c7232994917fda0c6dfa9') in 0.01461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Tilepalette/spritesheet_2.asset
+  artifactKey: Guid(524d35a715f5ed644bc2c8e9cdad74bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_2.asset using Guid(524d35a715f5ed644bc2c8e9cdad74bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c39e77839b9484732955b73923e4ea85') in 0.0260192 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tilepalette/spritesheet_23.asset
+  artifactKey: Guid(c0fd75e629b47aa41b131348b45e7242) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_23.asset using Guid(c0fd75e629b47aa41b131348b45e7242) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e0ba3b8ed3652f299c1f468f21d7ee77') in 0.0141902 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Tilepalette/spritesheet_13.asset
+  artifactKey: Guid(512c901c05966a54b873dcfaef041304) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_13.asset using Guid(512c901c05966a54b873dcfaef041304) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6ca829a07b81e505cff4c1c145f2d3a4') in 0.0141015 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Tilepalette/spritesheet_17.asset
+  artifactKey: Guid(951a5714237ef764aa0c44f60c97fae4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_17.asset using Guid(951a5714237ef764aa0c44f60c97fae4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4c32b1c14b3f46f8ab47d1a1707f205') in 0.0137233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Tilepalette/spritesheet_12.asset
+  artifactKey: Guid(c98e2f66125783641ad802cec8c5c1ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_12.asset using Guid(c98e2f66125783641ad802cec8c5c1ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57ab0f932a92edd7f5be87bbccc5a63e') in 0.0148615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Tilepalette/spritesheet_26.asset
+  artifactKey: Guid(da2c11ff35e96d54d95531e85ad4762d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_26.asset using Guid(da2c11ff35e96d54d95531e85ad4762d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'df93d40cafffb2e31eda354eb2c64281') in 0.0138156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tilepalette/spritesheet_31.asset
+  artifactKey: Guid(1c269c2330727f947b1ff37c6a846f92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_31.asset using Guid(1c269c2330727f947b1ff37c6a846f92) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f80f21da7eac7a89dc74d0273458984e') in 0.0160062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Tilepalette/spritesheet_21.asset
+  artifactKey: Guid(7826e39cde713ea4cafb7508b0cbd010) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/spritesheet_21.asset using Guid(7826e39cde713ea4cafb7508b0cbd010) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51d9eae142dc7be7f88093fb9cf65d19') in 0.015875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 272.841818 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/sample.png
+  artifactKey: Guid(abdbb5205b357c14f8e6dbce1354e500) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/sample.png using Guid(abdbb5205b357c14f8e6dbce1354e500) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5141f8b7709e8dfbdc9e97e3db567a35') in 0.0192699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.301391 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_03.png
+  artifactKey: Guid(ccaa9ae3169452346b9c9410d634432d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_03.png using Guid(ccaa9ae3169452346b9c9410d634432d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e5fcb8138e8027f1bd3e37074faedc69') in 0.0691993 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_13.png
+  artifactKey: Guid(e06c2af81f8e0944f8ed8cba87265892) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_13.png using Guid(e06c2af81f8e0944f8ed8cba87265892) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f48d675fa038b1e76ad7f86d95eeb90') in 0.0275972 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_35.png
+  artifactKey: Guid(5d495a26206d88b4db53260b5e0e523c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_35.png using Guid(5d495a26206d88b4db53260b5e0e523c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5bb31bb1db2f2facaa944b26f98fcf15') in 0.0346369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_41.png
+  artifactKey: Guid(02119845fa88f914baf56a34fc9e44fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_41.png using Guid(02119845fa88f914baf56a34fc9e44fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'df6390b5fce6dc51b9bf044e53b71d74') in 0.0155193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_21.png
+  artifactKey: Guid(500df9d0f144c844ab7117f27c4d0216) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_21.png using Guid(500df9d0f144c844ab7117f27c4d0216) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '77bdb8714fa9fd18655f7d063319d4e7') in 0.0548163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_33.png
+  artifactKey: Guid(562c16dca308a6647b2a4a3030e2c1c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_33.png using Guid(562c16dca308a6647b2a4a3030e2c1c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd8541d3d53e5f935c1dfaa3134669543') in 0.0159921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_65.png
+  artifactKey: Guid(ccd860d0dc1420b43ba09177953dbe30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_65.png using Guid(ccd860d0dc1420b43ba09177953dbe30) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b0005651d29491be8b53f10379d4a8f6') in 0.0589466 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_68.png
+  artifactKey: Guid(41dd02dda8066b8468282b3caf9140f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_68.png using Guid(41dd02dda8066b8468282b3caf9140f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f2ae6ae0c7e3cbe74f4bb3fe3455f29e') in 0.0158611 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_36.png
+  artifactKey: Guid(6bdafd1e89e66d94a99fb4ca5df865d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_36.png using Guid(6bdafd1e89e66d94a99fb4ca5df865d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9fb16134c5f6ad6ded7046fbc3cd5811') in 0.0162313 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_64.png
+  artifactKey: Guid(40491bed8df56ca48ab04cf464a4fa02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_64.png using Guid(40491bed8df56ca48ab04cf464a4fa02) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eda7d8b23e06c37bc46a03b60de868c7') in 0.0196285 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_40.png
+  artifactKey: Guid(007c7cd6fef7dd4408554bad774888ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_40.png using Guid(007c7cd6fef7dd4408554bad774888ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4cbfc13383de4211b91cec4e6e5afd78') in 0.0148172 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_54.png
+  artifactKey: Guid(27510e88cfef60e45b6a8f40e2e9104b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_54.png using Guid(27510e88cfef60e45b6a8f40e2e9104b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5b0ea8ece796a24ae33397a3d7e49af1') in 0.0153784 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_34.png
+  artifactKey: Guid(4929ae78994cb9e4eb4d7e7c172447ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_34.png using Guid(4929ae78994cb9e4eb4d7e7c172447ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0066889b17f4b4aa374b53942ece5efd') in 0.0160659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_07.png
+  artifactKey: Guid(b3ec352d336a4374b8a39681e8b07d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_07.png using Guid(b3ec352d336a4374b8a39681e8b07d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '56a835d5645a0cbfdcc142bd02a23fae') in 0.0159768 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_17.png
+  artifactKey: Guid(d522df3802d402c419429827137264a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/2D Platformer Jungle Pack (Tio Aimar)/PNG/jungle_pack_17.png using Guid(d522df3802d402c419429827137264a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5ad02258143794de564dbf2c97be2908') in 0.0524982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.612995 seconds.
+  path: Assets/Tilepalette/New Tile Palette.prefab
+  artifactKey: Guid(009e0204f540cdd448a311d39aca496c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/New Tile Palette.prefab using Guid(009e0204f540cdd448a311d39aca496c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd8a4c194cf9e466d28853498aa190279') in 0.0628744 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.701813 seconds.
+  path: Assets/Tilepalette/New Tile Palette.prefab
+  artifactKey: Guid(009e0204f540cdd448a311d39aca496c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Tilepalette/New Tile Palette.prefab using Guid(009e0204f540cdd448a311d39aca496c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '47553be1df2db852ffd5c60ecfab0573') in 0.0145471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.089606 seconds.
+  path: Assets/Tilepalette/jungle_pack_54_0.asset
+  artifactKey: Guid(df755d08fa2e9f04f8740c8bb2a90838) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tilepalette/jungle_pack_54_0.asset using Guid(df755d08fa2e9f04f8740c8bb2a90838) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'aedc45a8fe7ba8f306513bdfe72b976f') in 0.0701887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
